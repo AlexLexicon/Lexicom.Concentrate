@@ -26,7 +26,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Lexicom.Validation" Version="11.0.6" />
+    <PackageReference Include="Lexicom.Validation" Version="11.0.7" />
   </ItemGroup>
 
 </Project>

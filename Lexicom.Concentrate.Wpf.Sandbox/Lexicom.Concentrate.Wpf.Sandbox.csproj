@@ -22,9 +22,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Lexicom.Mvvm.For.Wpf" Version="11.0.6" />
-    <PackageReference Include="Lexicom.Validation.Amenities" Version="11.0.6" />
-    <PackageReference Include="Lexicom.Validation.For.Wpf" Version="11.0.6" />
+    <PackageReference Include="Lexicom.Mvvm.For.Wpf" Version="11.0.7" />
+    <PackageReference Include="Lexicom.Validation.Amenities" Version="11.0.7" />
+    <PackageReference Include="Lexicom.Validation.For.Wpf" Version="11.0.7" />
   </ItemGroup>
 
   <ItemGroup>
