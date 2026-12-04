@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
 
@@ -25,9 +25,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Lexicom.Validation.Amenities" Version="10.0.49" />
-    <PackageReference Include="Lexicom.Validation.Options" Version="10.0.49" />
-    <PackageReference Include="Lexicom.Wpf.Amenities.Abstractions" Version="10.0.49" />
+    <PackageReference Include="Lexicom.Validation.Amenities" Version="11.0.4" />
+    <PackageReference Include="Lexicom.Validation.Options" Version="11.0.4" />
+    <PackageReference Include="Lexicom.Wpf.Amenities.Abstractions" Version="11.0.4" />
   </ItemGroup>
 
 </Project>

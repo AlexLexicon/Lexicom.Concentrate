@@ -6,6 +6,7 @@
     <File Path=".github/workflows/dotnet7.yml" />
     <File Path=".github/workflows/dotnet8.yml" />
     <File Path=".github/workflows/dotnet9.yml" />
+    <File Path="dotnet11.yml" />
   </Folder>
   <Folder Name="/.images/">
     <File Path="lexicom.concentrate.nuget.icon.png" />
