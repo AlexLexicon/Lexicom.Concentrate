@@ -25,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Lexicom.Supports.ConsoleApp" Version="11.0.4" />
+    <PackageReference Include="Lexicom.Supports.ConsoleApp" Version="11.0.6" />
   </ItemGroup>
 
 </Project>
